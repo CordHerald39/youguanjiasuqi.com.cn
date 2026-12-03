@@ -1,0 +1,22 @@
+﻿{
+  "name": "油管加速器",
+  "short_name": "油管加速器",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a1a30",
+  "theme_color": "#0a1a30",
+  "lang": "zh-CN",
+  "description": "全球专线网络加速器，支持 PC / 手机 / 路由器全平台。",
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

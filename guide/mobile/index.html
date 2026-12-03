@@ -1,0 +1,151 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>油管加速器安卓/iOS 设置教程 - 权限、保活与热点共享</title>
+<meta name="description" content="油管加速器移动端教程：安卓 APK 安装与未知来源授权、VPN 权限、电池优化白名单保活、iOS 配置与小组件快捷连接、热点共享给其他设备的具体步骤。">
+<meta name="keywords" content="油管加速器安卓教程,iOS设置,VPN权限,后台保活,热点共享,手机加速器">
+<meta name="author" content="油管加速器官方网站">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="revisit-after" content="2 days">
+<link rel="canonical" href="https://youguanjiasuqi.com.cn/guide/mobile/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="油管加速器官方网站">
+<meta property="og:title" content="油管加速器安卓/iOS 设置教程 - 权限、保活与热点共享">
+<meta property="og:description" content="油管加速器移动端教程：安卓 APK 安装与未知来源授权、VPN 权限、电池优化白名单保活、iOS 配置与小组件快捷连接、热点共享给其他设备的具体步骤。">
+<meta property="og:url" content="https://youguanjiasuqi.com.cn/guide/mobile/">
+<meta property="og:image" content="https://youguanjiasuqi.com.cn/assets/ad-popup.png">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="油管加速器安卓/iOS 设置教程 - 权限、保活与热点共享">
+<meta name="twitter:description" content="油管加速器移动端教程：安卓 APK 安装与未知来源授权、VPN 权限、电池优化白名单保活、iOS 配置与小组件快捷连接、热点共享给其他设备的具体步骤。">
+<meta name="theme-color" content="#0a1a30">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="preload" as="style" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://youguanjiasuqi.com.cn/"}, {"@type": "ListItem", "position": 2, "name": "使用教程"}, {"@type": "ListItem", "position": 3, "name": "使用教程", "item": "https://youguanjiasuqi.com.cn/guide/"}, {"@type": "ListItem", "position": 4, "name": "移动端设置"}]}</script>
+</head>
+<body class="page-inner">
+<a id="top"></a>
+<header class="site-head">
+  <div class="top-ad-bar" role="complementary" aria-label="站点公告广告">
+    <span class="ad-tag">广告</span>
+    <p class="top-ad-text">【限时】新用户注册即送 3 天专线会员 + 2GB 试用流量，<b>油管加速器</b>全平台通用，海外网站 / 游戏 / 视频一站直连。</p>
+    <a class="top-ad-btn" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer">立即领取</a>
+    <button class="top-ad-close" type="button" aria-label="关闭公告栏">×</button>
+  </div>
+
+  <nav class="nav" aria-label="主导航"><div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="油管加速器官方网站首页"><span class="brand-mark" aria-hidden="true"></span><span class="brand-text">油管加速器<i>YouGuan Accelerator</i></span></a>
+    <div class="nav-links" id="navLinks"><a href="/">首页</a><a href="/download/">下载中心</a><a href="/features/">功能特性</a><a href="/pricing/">资费套餐</a><a href="/speedtest/">免费测速</a><a href="/status/">节点状态</a><a href="/guide/">使用教程</a><a href="/news/">资讯</a><a href="/support/">帮助中心</a><a href="/about/">关于我们</a></div>
+    <a class="nav-cta" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer">免费试用</a>
+    <button class="nav-toggle" type="button" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+  </div></nav>
+</header>
+<main id="main">
+<section class="page-head"><div class="wrap"><h1>安卓与 iOS 移动端设置</h1><p>移动端只需注意三件事：VPN 权限、后台保活、流量策略。</p></div></section><div class="wrap"><nav class="crumb" aria-label="面包屑导航"><a href="/">首页</a> <span aria-hidden="true">/</span> <span aria-current="page">使用教程</span> <span aria-hidden="true">/</span> <a href="/guide/">使用教程</a> <span aria-hidden="true">/</span> <span aria-current="page">移动端设置</span></nav></div>
+<section class="section">
+  <div class="wrap">
+    <h2>安卓设置步骤</h2>
+    <ol class="steps">
+      <li><p class="step-title">安装 APK</p><p>下载后系统会提示「禁止安装未知来源应用」，在弹窗中进入设置允许该来源，再返回继续安装。</p></li>
+      <li><p class="step-title">授予 VPN 权限</p><p>首次连接时系统弹出 VPN 连接请求，勾选「我信任此应用」后确定。此权限用于建立本地虚拟网卡，不会读取通讯录等数据。</p></li>
+      <li><p class="step-title">加入电池优化白名单</p><p>设置 → 电池 → 应用启动管理，将油管加速器设为「手动管理」并允许后台活动，避免锁屏后被系统清理导致断线。</p></li>
+      <li><p class="step-title">选择模式与节点</p><p>手机上建议保持「规则模式」，可显著减少流量消耗；下载大文件或看 4K 时切到对应优化节点。</p></li>
+    </ol>
+
+    <div class="ad-box ad-banner" role="complementary" aria-label="展示广告">
+    <span class="ad-tag">广告</span>
+    <a class="ad-creative" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer">
+      <img fetchpriority="high" src="https://free.picui.cn/free/2026/06/05/6a229370bf0c1.png" alt="Clash 机场推荐横幅广告" referrerpolicy="no-referrer" width="1200" height="300">
+      <span class="ad-copy"><b>Clash 机场推荐 · 油管加速器同源线路</b><i>三网优选 / 原生 IP / 24 小时客服，注册即送体验时长</i><em class="ad-cta">前往下载 →</em></span>
+    </a>
+  </div>
+
+    <h2 style="margin-top:24px">iOS 设置步骤</h2>
+    <ul>
+      <li>从 App Store 或官网引导页安装后，首次连接需在「设置 → 通用 → VPN 与设备管理」中允许配置描述文件。</li>
+      <li>连接时状态栏会出现 VPN 图标，代表已生效；下拉控制中心可快速开关。</li>
+      <li>可添加桌面小组件显示当前节点与延迟，点击即切换。</li>
+      <li>iOS 后台策略较严格，长时间挂后台可能被挂起，重新打开会自动恢复连接。</li>
+    </ul>
+
+    <h2>热点共享给平板 / 主机</h2>
+    <ol>
+      <li>手机先连接专线并确认生效。</li>
+      <li>开启「个人热点」，让其他设备连接该热点。</li>
+      <li>安卓需在客户端中开启「允许共享网络」；iOS 需在设置中允许热点共享 VPN 流量（部分运营商限制）。</li>
+      <li>连接后在被共享设备上访问测速页确认出口 IP 已改变。</li>
+    </ol>
+    <div class="note">注意：热点共享会显著增加流量消耗，4K 视频约 1.5–3 GB / 小时，请留意套餐额度。</div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div>
+        <p class="col-title">油管加速器 · YouGuan Accelerator</p>
+        <p>油管加速器（youguanjiasuqi.com.cn）是面向跨境办公、海外游戏与流媒体访问的网络加速服务，自建 1,500+ 全球专线节点，支持 Windows、macOS、Android、iOS、路由器与主机端。</p>
+        <p class="small">客服电话：400-816-2088<br>客服邮箱：<a href="mailto:support@youguanjiasuqi.com.cn">support@youguanjiasuqi.com.cn</a></p>
+      </div>
+      <div><p class="col-title">产品</p><ul>
+        <li><a href="/download/">全平台下载</a></li>
+        <li><a href="/features/">功能特性</a></li>
+        <li><a href="/pricing/">资费套餐</a></li>
+        <li><a href="/speedtest/">免费测速</a></li>
+        <li><a href="/status/">节点状态</a></li>
+      </ul></div>
+      <div><p class="col-title">支持</p><ul>
+        <li><a href="/guide/">新手教程</a></li>
+        <li><a href="/support/">帮助中心</a></li>
+        <li><a href="/support/connect/">连不上处理</a></li>
+        <li><a href="/support/refund/">退款政策</a></li>
+        <li><a href="/contact/">联系我们</a></li>
+      </ul></div>
+      <div><p class="col-title">关于</p><ul>
+        <li><a href="/about/">关于我们</a></li>
+        <li><a href="/reviews/">用户评价</a></li>
+        <li><a href="/news/">资讯中心</a></li>
+        <li><a href="/legal/terms/">服务条款</a></li>
+        <li><a href="/legal/privacy/">隐私政策</a></li>
+      </ul></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> 油管加速器 youguanjiasuqi.com.cn · 本站为示例演示站点，页面数据均为演示用途</span>
+      <span><a href="/sitemap.xml">网站地图</a> · <a href="/robots.txt">robots</a> · <a href="/legal/terms/">条款</a> · <a href="/legal/privacy/">隐私</a></span>
+    </div>
+  </div>
+</footer>
+<button class="to-top" type="button" aria-label="回到顶部">↑</button>
+<div class="float-ad" role="complementary" aria-label="悬浮广告">
+    <button class="float-ad-close" type="button" aria-label="关闭悬浮广告">×</button>
+    <a class="float-ad-link" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer">
+      <span class="float-ad-tag">广告</span>
+      <b>油管加速器 · 限时 3 天免费</b>
+      <i>点击领取专线会员 →</i>
+    </a>
+  </div>
+<div class="popup-mask" aria-hidden="true"></div>
+  <div class="popup-ad" role="dialog" aria-modal="true" aria-labelledby="popup-title">
+    <div class="popup-content" role="document">
+      <button class="popup-close" type="button" aria-label="关闭广告">×</button>
+      <span class="popup-ad-label">广告</span>
+      <div class="popup-stack">
+        <a class="popup-link" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer">
+          <p class="popup-title" id="popup-title">Clash 机场推荐</p>
+          <img class="popup-image" src="https://free.picui.cn/free/2026/06/05/6a229370bf0c1.png" alt="Clash 机场推荐广告" loading="lazy" referrerpolicy="no-referrer">
+        </a>
+        <div class="popup-shop-wrap"><a class="popup-shop-btn" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer" aria-label="打开加速器下载页面">加速器下载</a></div>
+      </div>
+    </div>
+  </div>
+<script src="/assets/main.js" defer></script>
+</body>
+</html>
+

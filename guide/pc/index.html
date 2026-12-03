@@ -1,0 +1,169 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>油管加速器 Windows/Mac 客户端配置教程 - TUN模式与进程分流</title>
+<meta name="description" content="油管加速器 PC 端配置指南：安装与权限授予、规则/全局/TUN 三种模式区别、开机自启、按进程分流、浏览器代理冲突与常见报错处理，适用于 Win10/11 与 macOS。">
+<meta name="keywords" content="油管加速器pc教程,Windows加速器设置,TUN模式,macOS配置,进程分流,代理冲突">
+<meta name="author" content="油管加速器官方网站">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="revisit-after" content="2 days">
+<link rel="canonical" href="https://youguanjiasuqi.com.cn/guide/pc/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="油管加速器官方网站">
+<meta property="og:title" content="油管加速器 Windows/Mac 客户端配置教程 - TUN模式与进程分流">
+<meta property="og:description" content="油管加速器 PC 端配置指南：安装与权限授予、规则/全局/TUN 三种模式区别、开机自启、按进程分流、浏览器代理冲突与常见报错处理，适用于 Win10/11 与 macOS。">
+<meta property="og:url" content="https://youguanjiasuqi.com.cn/guide/pc/">
+<meta property="og:image" content="https://youguanjiasuqi.com.cn/assets/ad-popup.png">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="油管加速器 Windows/Mac 客户端配置教程 - TUN模式与进程分流">
+<meta name="twitter:description" content="油管加速器 PC 端配置指南：安装与权限授予、规则/全局/TUN 三种模式区别、开机自启、按进程分流、浏览器代理冲突与常见报错处理，适用于 Win10/11 与 macOS。">
+<meta name="theme-color" content="#0a1a30">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="preload" as="style" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://youguanjiasuqi.com.cn/"}, {"@type": "ListItem", "position": 2, "name": "使用教程"}, {"@type": "ListItem", "position": 3, "name": "使用教程", "item": "https://youguanjiasuqi.com.cn/guide/"}, {"@type": "ListItem", "position": 4, "name": "PC 端配置"}]}</script>
+</head>
+<body class="page-inner">
+<a id="top"></a>
+<header class="site-head">
+  <div class="top-ad-bar" role="complementary" aria-label="站点公告广告">
+    <span class="ad-tag">广告</span>
+    <p class="top-ad-text">【限时】新用户注册即送 3 天专线会员 + 2GB 试用流量，<b>油管加速器</b>全平台通用，海外网站 / 游戏 / 视频一站直连。</p>
+    <a class="top-ad-btn" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer">立即领取</a>
+    <button class="top-ad-close" type="button" aria-label="关闭公告栏">×</button>
+  </div>
+
+  <nav class="nav" aria-label="主导航"><div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="油管加速器官方网站首页"><span class="brand-mark" aria-hidden="true"></span><span class="brand-text">油管加速器<i>YouGuan Accelerator</i></span></a>
+    <div class="nav-links" id="navLinks"><a href="/">首页</a><a href="/download/">下载中心</a><a href="/features/">功能特性</a><a href="/pricing/">资费套餐</a><a href="/speedtest/">免费测速</a><a href="/status/">节点状态</a><a href="/guide/">使用教程</a><a href="/news/">资讯</a><a href="/support/">帮助中心</a><a href="/about/">关于我们</a></div>
+    <a class="nav-cta" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer">免费试用</a>
+    <button class="nav-toggle" type="button" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+  </div></nav>
+</header>
+<main id="main">
+<section class="page-head"><div class="wrap"><h1>Windows / macOS 客户端配置</h1><p>从安装权限到进程分流，PC 端所有关键设置一次说清。</p></div></section><div class="wrap"><nav class="crumb" aria-label="面包屑导航"><a href="/">首页</a> <span aria-hidden="true">/</span> <span aria-current="page">使用教程</span> <span aria-hidden="true">/</span> <a href="/guide/">使用教程</a> <span aria-hidden="true">/</span> <span aria-current="page">PC 端配置</span></nav></div>
+<section class="section">
+  <div class="wrap">
+    <h2>1. 安装与权限</h2>
+    <ul>
+      <li>Windows：右键安装包 →「以管理员身份运行」，TUN 模式需要安装虚拟网卡驱动，请允许。</li>
+      <li>macOS：拖入「应用程序」，首次启动在「系统设置 → 隐私与安全性」中允许扩展加载。</li>
+      <li>安装路径建议不含中文与空格，避免个别游戏反作弊误判。</li>
+    </ul>
+
+    <h2>2. 三种代理模式</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>模式</th><th>原理</th><th>推荐场景</th></tr></thead>
+        <tbody>
+          <tr><td>规则模式</td><td>按内置域名规则分流，国内直连</td><td>日常浏览、办公、追剧（默认）</td></tr>
+          <tr><td>全局模式</td><td>所有流量走专线</td><td>目标站点未被规则收录时临时使用</td></tr>
+          <tr><td>TUN 模式</td><td>虚拟网卡接管 TCP/UDP，绕过应用层代理</td><td>游戏联机、需要 UDP 的语音与直播工具</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="ad-box ad-banner" role="complementary" aria-label="展示广告">
+    <span class="ad-tag">广告</span>
+    <a class="ad-creative" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer">
+      <img fetchpriority="high" src="https://free.picui.cn/free/2026/06/05/6a229370bf0c1.png" alt="Clash 机场推荐横幅广告" referrerpolicy="no-referrer" width="1200" height="300">
+      <span class="ad-copy"><b>Clash 机场推荐 · 油管加速器同源线路</b><i>三网优选 / 原生 IP / 24 小时客服，注册即送体验时长</i><em class="ad-cta">前往下载 →</em></span>
+    </a>
+  </div>
+
+    <h2 style="margin-top:24px">3. 按进程分流</h2>
+    <p>进入「设置 → 分流 → 进程规则」，可只让指定程序走专线，例如：</p>
+    <ul>
+      <li><span class="kbd">chrome.exe</span> 走专线，其余直连 —— 适合只在浏览器查海外资料。</li>
+      <li><span class="kbd">Game.exe</span> + TUN 模式 —— 保证游戏 UDP 流量不被丢弃。</li>
+      <li><span class="kbd">git.exe</span> / <span class="kbd">node.exe</span> —— 加速海外代码仓库与包源拉取。</li>
+    </ul>
+    <p class="small muted">进程名可在任务管理器「详细信息」页签中确认，注意区分大小写。</p>
+
+    <h2>4. 浏览器代理冲突</h2>
+    <p>若浏览器安装了代理类扩展，可能与客户端系统代理冲突，表现为「已连接但全部网站 502」。处理：关闭扩展的代理功能，或在扩展中设置为「使用系统代理」。</p>
+
+    <h2>5. 常见报错</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>提示</th><th>含义</th><th>处理</th></tr></thead>
+        <tbody>
+          <tr><td>ERR_TUN_HELPER_NOT_RUNNING</td><td>TUN 辅助进程未启动</td><td>以管理员重启客户端，或重装驱动</td></tr>
+          <tr><td>端口冲突 7890</td><td>端口被占用</td><td>设置中改端口，或关闭占用程序</td></tr>
+          <tr><td>订阅更新失败</td><td>本地网络无法访问订阅域名</td><td>先切换规则模式为全局再更新</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div>
+        <p class="col-title">油管加速器 · YouGuan Accelerator</p>
+        <p>油管加速器（youguanjiasuqi.com.cn）是面向跨境办公、海外游戏与流媒体访问的网络加速服务，自建 1,500+ 全球专线节点，支持 Windows、macOS、Android、iOS、路由器与主机端。</p>
+        <p class="small">客服电话：400-816-2088<br>客服邮箱：<a href="mailto:support@youguanjiasuqi.com.cn">support@youguanjiasuqi.com.cn</a></p>
+      </div>
+      <div><p class="col-title">产品</p><ul>
+        <li><a href="/download/">全平台下载</a></li>
+        <li><a href="/features/">功能特性</a></li>
+        <li><a href="/pricing/">资费套餐</a></li>
+        <li><a href="/speedtest/">免费测速</a></li>
+        <li><a href="/status/">节点状态</a></li>
+      </ul></div>
+      <div><p class="col-title">支持</p><ul>
+        <li><a href="/guide/">新手教程</a></li>
+        <li><a href="/support/">帮助中心</a></li>
+        <li><a href="/support/connect/">连不上处理</a></li>
+        <li><a href="/support/refund/">退款政策</a></li>
+        <li><a href="/contact/">联系我们</a></li>
+      </ul></div>
+      <div><p class="col-title">关于</p><ul>
+        <li><a href="/about/">关于我们</a></li>
+        <li><a href="/reviews/">用户评价</a></li>
+        <li><a href="/news/">资讯中心</a></li>
+        <li><a href="/legal/terms/">服务条款</a></li>
+        <li><a href="/legal/privacy/">隐私政策</a></li>
+      </ul></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> 油管加速器 youguanjiasuqi.com.cn · 本站为示例演示站点，页面数据均为演示用途</span>
+      <span><a href="/sitemap.xml">网站地图</a> · <a href="/robots.txt">robots</a> · <a href="/legal/terms/">条款</a> · <a href="/legal/privacy/">隐私</a></span>
+    </div>
+  </div>
+</footer>
+<button class="to-top" type="button" aria-label="回到顶部">↑</button>
+<div class="float-ad" role="complementary" aria-label="悬浮广告">
+    <button class="float-ad-close" type="button" aria-label="关闭悬浮广告">×</button>
+    <a class="float-ad-link" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer">
+      <span class="float-ad-tag">广告</span>
+      <b>油管加速器 · 限时 3 天免费</b>
+      <i>点击领取专线会员 →</i>
+    </a>
+  </div>
+<div class="popup-mask" aria-hidden="true"></div>
+  <div class="popup-ad" role="dialog" aria-modal="true" aria-labelledby="popup-title">
+    <div class="popup-content" role="document">
+      <button class="popup-close" type="button" aria-label="关闭广告">×</button>
+      <span class="popup-ad-label">广告</span>
+      <div class="popup-stack">
+        <a class="popup-link" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer">
+          <p class="popup-title" id="popup-title">Clash 机场推荐</p>
+          <img class="popup-image" src="https://free.picui.cn/free/2026/06/05/6a229370bf0c1.png" alt="Clash 机场推荐广告" loading="lazy" referrerpolicy="no-referrer">
+        </a>
+        <div class="popup-shop-wrap"><a class="popup-shop-btn" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer" aria-label="打开加速器下载页面">加速器下载</a></div>
+      </div>
+    </div>
+  </div>
+<script src="/assets/main.js" defer></script>
+</body>
+</html>
+

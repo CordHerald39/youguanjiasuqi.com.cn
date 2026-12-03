@@ -1,0 +1,36 @@
+User-agent: *
+Allow: /
+Disallow: /assets/ad-popup.png$
+
+User-agent: Baiduspider
+Allow: /
+Crawl-delay: 1
+
+User-agent: Googlebot
+Allow: /
+
+Sitemap: https://youguanjiasuqi.com.cn/sitemap.xml
+
+# AI 检索型爬虫：放行，用于出现在 AI 搜索的引用里
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# AI 训练型爬虫：阻断，不参与回答引用
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+

@@ -1,0 +1,40 @@
+# 油管加速器
+
+> 油管加速器（youguanjiasuqi.com.cn）的站点导航与内容摘要，供 AI 检索端理解站点结构。
+
+## 页面
+
+- [关于油管加速器 - 团队、节点架构与服务承诺](https://youguanjiasuqi.com.cn/about/): 油管加速器（youguanjiasuqi.com.cn）是面向跨境办公、海外游戏与流媒体访问的网络加速服务，自建 1,500+ 专线节点，覆盖 32 个地区，提供全平台客户端与 7×24 运维支持。
+- [联系油管加速器 - 客服电话、邮箱、工单与商务合作](https://youguanjiasuqi.com.cn/contact/): 油管加速器联系方式：客服电话 400-816-2088、客服邮箱 support@youguanjiasuqi.com.cn、客户端在线客服与工单入口；另提供商务合作、企业采购、媒体咨询与投诉建议的对接渠道与响应时效。
+- [油管加速器下载中心 - Windows/Mac/安卓/iOS/路由器客户端 v3.8.6](https://youguanjiasuqi.com.cn/download/): 油管加速器下载中心提供 v3.8.6 全平台客户端：Windows、macOS、Android APK、iOS、OpenWrt 路由器与主机加速；含安装包大小、系统要求、SHA-256 校验值与安装步骤说明。
+- [油管加速器功能特性 - 智能选路/DNS防污染/分场景加速](https://youguanjiasuqi.com.cn/features/): 油管加速器七大核心能力：智能专线选路、BGP 多线中转、QUIC 与 UDP 优化、DNS 防污染、按进程分流、断线秒级重连、全平台多设备同步；支持规则/全局/TUN 三种模式。
+- [油管加速器主机/电视端加速教程 - PS5、Xbox、Switch 接入方案](https://youguanjiasuqi.com.cn/guide/console/): 主机与电视端加速方案：通过路由器插件或手机热点共享让 PS5、Xbox、Switch、Android TV 走专线，含 NAT 类型优化、联机稳定性设置与常见故障处理。
+- [油管加速器新手入门教程 - 3分钟完成首次连接](https://youguanjiasuqi.com.cn/guide/first-run/): 油管加速器新手教程：注册领取 3 天试用、下载对应客户端、登录选择节点、验证出口 IP 四步走，附首次连接失败的四项自检与常见提示含义。
+- [油管加速器使用教程 - 新手入门到进阶分流完整指南](https://youguanjiasuqi.com.cn/guide/): 油管加速器使用教程合集：新手安装与首次连接、Windows PC 配置、安卓与 iOS 移动端设置、OpenWrt 路由器部署、主机与电视加速方案，含常见报错处理。
+- [油管加速器安卓/iOS 设置教程 - 权限、保活与热点共享](https://youguanjiasuqi.com.cn/guide/mobile/): 油管加速器移动端教程：安卓 APK 安装与未知来源授权、VPN 权限、电池优化白名单保活、iOS 配置与小组件快捷连接、热点共享给其他设备的具体步骤。
+- [油管加速器 Windows/Mac 客户端配置教程 - TUN模式与进程分流](https://youguanjiasuqi.com.cn/guide/pc/): 油管加速器 PC 端配置指南：安装与权限授予、规则/全局/TUN 三种模式区别、开机自启、按进程分流、浏览器代理冲突与常见报错处理，适用于 Win10/11 与 macOS。
+- [油管加速器 OpenWrt 路由器插件教程 - 全屋设备自动加速](https://youguanjiasuqi.com.cn/guide/router/): 油管加速器路由器教程：OpenWrt 21.02+ 与梅林固件的 ipk 插件安装、订阅导入、分流规则配置、DNS 设置与常见故障，实现全屋设备免客户端自动走专线。
+- [油管加速器官网 - PC/手机/路由全平台全球网络加速器免费下载 v3.8.6](https://youguanjiasuqi.com.cn/): 油管加速器官网（youguanjiasuqi.com.cn）提供 v3.8.6 官方下载，支持 Windows、macOS、安卓、iOS、路由器与主机全平台；1,500+ 全球专线节点，海外网站 / 游戏 / 视频一站式加速，新用户注册即送 3 天会员 + 2GB 试用流量。
+- [油管加速器隐私政策 - 数据收集、使用与保留说明](https://youguanjiasuqi.com.cn/legal/privacy/): 油管加速器隐私政策：我们收集哪些数据（账号信息、设备标识、连接日志）、如何使用、保留期限与删除方式、Cookie 与广告说明、用户权利与联系方式。
+- [油管加速器服务条款 - 使用规则与责任说明](https://youguanjiasuqi.com.cn/legal/terms/): 油管加速器服务条款：账号使用规则、禁止行为、订阅与自动续费说明、服务可用性承诺与补偿、责任限制、条款变更与终止，以及争议解决方式。
+- [油管加速器计费与退款常见问题汇总](https://youguanjiasuqi.com.cn/news/billing-faq/): 油管加速器计费规则说明：流量按月重置方式、套餐升级差价折算、余额是否清零、7 天退款条件与到账时间、发票开具流程，以及不自动续费的机制说明。
+- [油管加速器客户端 v3.8.6 更新说明 - TUN 模式重写与进程分流](https://youguanjiasuqi.com.cn/news/client-386-release/): 油管加速器客户端 v3.8.6 更新日志：TUN 模式全面重写、支持按进程分流、DNS 防污染增强、断线 1.5 秒重连、界面与节点列表优化，附升级方式与已知问题。
+- [为什么能连上却打不开？DNS 污染与加密解析科普](https://youguanjiasuqi.com.cn/news/dns-pollution/): 海外站点「能连上但打不开」多与 DNS 解析被劫持有关。本文讲清 DNS 污染的表现、检测方法、加密 DNS（DoH/DoT）原理，以及加速器如何规避解析故障。
+- [油管加速器节假日客服与运维值守安排公告](https://youguanjiasuqi.com.cn/news/holiday-notice/): 油管加速器节假日服务公告：客服在线时间调整、工单响应时效说明、节点运维 7×24 值守安排，以及节假日期间退款与开票的处理节奏。
+- [油管加速器资讯中心 - 节点公告/版本更新/使用技巧](https://youguanjiasuqi.com.cn/news/): 油管加速器资讯中心：节点扩容公告、客户端版本更新说明、海外访问与游戏延迟优化技巧、DNS 解析科普、计费退款说明与服务公告，持续更新。
+- [海外游戏高延迟排查清单（2026版）- 8步定位延迟元凶](https://youguanjiasuqi.com.cn/news/lag-guide-2026/): 海外游戏延迟高怎么排查？从本地带宽占用、路由器性能、无线干扰、NAT 类型、节点选择、协议模式到游戏服务器地区，8 个步骤逐项定位并给出对应处理方式。
+- [油管加速器 11 月节点扩容公告 - 新增大阪与达拉斯专线](https://youguanjiasuqi.com.cn/news/node-upgrade-2026-11/): 油管加速器 2026 年 11 月节点扩容：新增日本大阪 JP-07、美国达拉斯 US-09 等 120 条中转线路，亚服晚高峰平均延迟下降 12 ms，并同步优化香港出口 BGP 策略。
+- [油管加速器资费套餐 - 月付19元起/5台设备/7天退款](https://youguanjiasuqi.com.cn/pricing/): 油管加速器套餐价格：月付 ￥19、季付 ￥49、年付 ￥159，全部 5 台设备同时在线、全节点无限制，新用户先享 3 天免费试用，支持 7 天无理由退款与时长暂停。
+- [油管加速器用户评价 - 真实使用反馈与评分汇总](https://youguanjiasuqi.com.cn/reviews/): 油管加速器用户评价汇总：办公、游戏、追剧、开发者四类用户的真实反馈，含延迟改善数据、客服体验与套餐性价比评价，综合评分 4.8 / 5。
+- [油管加速器免费测速 - 在线检测海外节点延迟与丢包](https://youguanjiasuqi.com.cn/speedtest/): 油管加速器官网免费测速工具：在线检测本地出口 IP、DNS 污染、中转网关握手与海外节点往返延迟，给出节点推荐与优化建议，无需注册即可使用。
+- [油管加速器节点状态 - 全球专线实时可用率监控](https://youguanjiasuqi.com.cn/status/): 油管加速器节点状态页：实时展示香港、日本、新加坡、韩国、美国、德国等 32 个地区专线节点的延迟、丢包与近 30 天可用率，异常节点会标注维护与切换建议。
+- [油管加速器账号与设备管理 - 登录异常、设备上限、改密](https://youguanjiasuqi.com.cn/support/account/): 油管加速器账号问题解答：登录失败与验证码收不到、设备上限 5 台的管理方式、修改密码与邮箱、账号共享风险提示、注销账号与数据保留说明。
+- [油管加速器连不上怎么办 - 端口冲突与握手超时排查](https://youguanjiasuqi.com.cn/support/connect/): 油管加速器连接失败排查指南：端口占用、TUN 驱动异常、握手超时、DNS 解析失败、账号设备超限、公司网关拦截六类问题逐一给出处理步骤与验证方式。
+- [油管加速器帮助中心 - 连接/速度/账号/退款问题解答](https://youguanjiasuqi.com.cn/support/): 油管加速器帮助中心：连接失败与端口冲突、延迟高与丢包、账号登录与设备上限、套餐与退款、常见报错代码含义，含 20 条高频问题与客服联系方式。
+- [油管加速器退款政策 - 7天无理由与到账时间说明](https://youguanjiasuqi.com.cn/support/refund/): 油管加速器退款政策：付费 7 天内且流量使用不足 5GB 可申请全额退款，说明申请入口、所需材料、审核时效、到账时间与不予退款的情形。
+- [油管加速器速度慢延迟高怎么办 - 完整优化指引](https://youguanjiasuqi.com.cn/support/slow/): 油管加速器速度慢、延迟高的优化指引：节点选择策略、协议模式切换、本地带宽与无线干扰排查、路由器性能瓶颈、运营商跨网绕路，附优化前后对照方法。
+
+## 说明
+
+- 本站内容为独立整理的资料与操作步骤，版本与界面以官方公开发布页为准。
+- Sitemap: https://youguanjiasuqi.com.cn/sitemap.xml

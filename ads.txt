@@ -1,0 +1,4 @@
+﻿# 广告位授权文件（示例）
+# 若接入真实广告联盟，请在此填写：域名, 发布商ID, DIRECT/RESELLER, 认证机构ID
+# example.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+

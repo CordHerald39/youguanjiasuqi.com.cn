@@ -1,0 +1,154 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>油管加速器主机/电视端加速教程 - PS5、Xbox、Switch 接入方案</title>
+<meta name="description" content="主机与电视端加速方案：通过路由器插件或手机热点共享让 PS5、Xbox、Switch、Android TV 走专线，含 NAT 类型优化、联机稳定性设置与常见故障处理。">
+<meta name="keywords" content="主机加速,PS5加速,Xbox加速,Switch加速,电视加速,NAT类型,联机延迟">
+<meta name="author" content="油管加速器官方网站">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="revisit-after" content="2 days">
+<link rel="canonical" href="https://youguanjiasuqi.com.cn/guide/console/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="油管加速器官方网站">
+<meta property="og:title" content="油管加速器主机/电视端加速教程 - PS5、Xbox、Switch 接入方案">
+<meta property="og:description" content="主机与电视端加速方案：通过路由器插件或手机热点共享让 PS5、Xbox、Switch、Android TV 走专线，含 NAT 类型优化、联机稳定性设置与常见故障处理。">
+<meta property="og:url" content="https://youguanjiasuqi.com.cn/guide/console/">
+<meta property="og:image" content="https://youguanjiasuqi.com.cn/assets/ad-popup.png">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="油管加速器主机/电视端加速教程 - PS5、Xbox、Switch 接入方案">
+<meta name="twitter:description" content="主机与电视端加速方案：通过路由器插件或手机热点共享让 PS5、Xbox、Switch、Android TV 走专线，含 NAT 类型优化、联机稳定性设置与常见故障处理。">
+<meta name="theme-color" content="#0a1a30">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="preload" as="style" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://youguanjiasuqi.com.cn/"}, {"@type": "ListItem", "position": 2, "name": "使用教程"}, {"@type": "ListItem", "position": 3, "name": "使用教程", "item": "https://youguanjiasuqi.com.cn/guide/"}, {"@type": "ListItem", "position": 4, "name": "主机与电视"}]}</script>
+</head>
+<body class="page-inner">
+<a id="top"></a>
+<header class="site-head">
+  <div class="top-ad-bar" role="complementary" aria-label="站点公告广告">
+    <span class="ad-tag">广告</span>
+    <p class="top-ad-text">【限时】新用户注册即送 3 天专线会员 + 2GB 试用流量，<b>油管加速器</b>全平台通用，海外网站 / 游戏 / 视频一站直连。</p>
+    <a class="top-ad-btn" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer">立即领取</a>
+    <button class="top-ad-close" type="button" aria-label="关闭公告栏">×</button>
+  </div>
+
+  <nav class="nav" aria-label="主导航"><div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="油管加速器官方网站首页"><span class="brand-mark" aria-hidden="true"></span><span class="brand-text">油管加速器<i>YouGuan Accelerator</i></span></a>
+    <div class="nav-links" id="navLinks"><a href="/">首页</a><a href="/download/">下载中心</a><a href="/features/">功能特性</a><a href="/pricing/">资费套餐</a><a href="/speedtest/">免费测速</a><a href="/status/">节点状态</a><a href="/guide/">使用教程</a><a href="/news/">资讯</a><a href="/support/">帮助中心</a><a href="/about/">关于我们</a></div>
+    <a class="nav-cta" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer">免费试用</a>
+    <button class="nav-toggle" type="button" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+  </div></nav>
+</header>
+<main id="main">
+<section class="page-head"><div class="wrap"><h1>主机 / 电视端加速方案</h1><p>主机无法直接安装客户端，用路由器插件或热点共享两种方式接入专线。</p></div></section><div class="wrap"><nav class="crumb" aria-label="面包屑导航"><a href="/">首页</a> <span aria-hidden="true">/</span> <span aria-current="page">使用教程</span> <span aria-hidden="true">/</span> <a href="/guide/">使用教程</a> <span aria-hidden="true">/</span> <span aria-current="page">主机与电视</span></nav></div>
+<section class="section">
+  <div class="wrap">
+    <h2>方案一：路由器插件（推荐）</h2>
+    <ol class="steps">
+      <li><p class="step-title">路由器接入专线</p><p>按<a href="/guide/router/">路由器教程</a>完成插件安装与订阅导入。</p></li>
+      <li><p class="step-title">主机联网</p><p>PS5 / Xbox / Switch 使用有线或 Wi-Fi 连接该路由器，无需在主机上做任何设置。</p></li>
+      <li><p class="step-title">优化 NAT 类型</p><p>在路由器开启 UPnP 与 NAT 穿透，PS5 网络测试中争取 NAT 类型 2；类型 3 会影响组队语音与匹配。</p></li>
+      <li><p class="step-title">验证</p><p>主机内置浏览器访问测速页（或用局域网内手机验证），确认出口 IP 已改变。</p></li>
+    </ol>
+
+    <h2>方案二：手机热点共享</h2>
+    <ul>
+      <li>手机连接专线后开启个人热点，主机连该热点即可继承加速。</li>
+      <li>优点：无需刷路由器，临时可用；缺点：手机发热、流量消耗大。</li>
+      <li>建议在主机网络中把该热点标记为「计量连接」，避免系统自动下载大更新。</li>
+    </ul>
+
+    <div class="ad-box ad-banner" role="complementary" aria-label="展示广告">
+    <span class="ad-tag">广告</span>
+    <a class="ad-creative" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer">
+      <img fetchpriority="high" src="https://free.picui.cn/free/2026/06/05/6a229370bf0c1.png" alt="Clash 机场推荐横幅广告" referrerpolicy="no-referrer" width="1200" height="300">
+      <span class="ad-copy"><b>Clash 机场推荐 · 油管加速器同源线路</b><i>三网优选 / 原生 IP / 24 小时客服，注册即送体验时长</i><em class="ad-cta">前往下载 →</em></span>
+    </a>
+  </div>
+
+    <h2 style="margin-top:24px">联机稳定性建议</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>项目</th><th>建议设置</th><th>说明</th></tr></thead>
+        <tbody>
+          <tr><td>节点选择</td><td>与游戏服务器同区（日服选 JP、美服选 US）</td><td>跨区中转会增加 60–120 ms</td></tr>
+          <tr><td>连接方式</td><td>优先有线</td><td>无线抖动通常是丢包主因</td></tr>
+          <tr><td>NAT 类型</td><td>类型 2 / 开放</td><td>类型 3 会导致组队失败</td></tr>
+          <tr><td>MTU</td><td>1480（默认）或 1400 试探</td><td>分片丢失会造成「进游戏秒退」</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div>
+        <p class="col-title">油管加速器 · YouGuan Accelerator</p>
+        <p>油管加速器（youguanjiasuqi.com.cn）是面向跨境办公、海外游戏与流媒体访问的网络加速服务，自建 1,500+ 全球专线节点，支持 Windows、macOS、Android、iOS、路由器与主机端。</p>
+        <p class="small">客服电话：400-816-2088<br>客服邮箱：<a href="mailto:support@youguanjiasuqi.com.cn">support@youguanjiasuqi.com.cn</a></p>
+      </div>
+      <div><p class="col-title">产品</p><ul>
+        <li><a href="/download/">全平台下载</a></li>
+        <li><a href="/features/">功能特性</a></li>
+        <li><a href="/pricing/">资费套餐</a></li>
+        <li><a href="/speedtest/">免费测速</a></li>
+        <li><a href="/status/">节点状态</a></li>
+      </ul></div>
+      <div><p class="col-title">支持</p><ul>
+        <li><a href="/guide/">新手教程</a></li>
+        <li><a href="/support/">帮助中心</a></li>
+        <li><a href="/support/connect/">连不上处理</a></li>
+        <li><a href="/support/refund/">退款政策</a></li>
+        <li><a href="/contact/">联系我们</a></li>
+      </ul></div>
+      <div><p class="col-title">关于</p><ul>
+        <li><a href="/about/">关于我们</a></li>
+        <li><a href="/reviews/">用户评价</a></li>
+        <li><a href="/news/">资讯中心</a></li>
+        <li><a href="/legal/terms/">服务条款</a></li>
+        <li><a href="/legal/privacy/">隐私政策</a></li>
+      </ul></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> 油管加速器 youguanjiasuqi.com.cn · 本站为示例演示站点，页面数据均为演示用途</span>
+      <span><a href="/sitemap.xml">网站地图</a> · <a href="/robots.txt">robots</a> · <a href="/legal/terms/">条款</a> · <a href="/legal/privacy/">隐私</a></span>
+    </div>
+  </div>
+</footer>
+<button class="to-top" type="button" aria-label="回到顶部">↑</button>
+<div class="float-ad" role="complementary" aria-label="悬浮广告">
+    <button class="float-ad-close" type="button" aria-label="关闭悬浮广告">×</button>
+    <a class="float-ad-link" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer">
+      <span class="float-ad-tag">广告</span>
+      <b>油管加速器 · 限时 3 天免费</b>
+      <i>点击领取专线会员 →</i>
+    </a>
+  </div>
+<div class="popup-mask" aria-hidden="true"></div>
+  <div class="popup-ad" role="dialog" aria-modal="true" aria-labelledby="popup-title">
+    <div class="popup-content" role="document">
+      <button class="popup-close" type="button" aria-label="关闭广告">×</button>
+      <span class="popup-ad-label">广告</span>
+      <div class="popup-stack">
+        <a class="popup-link" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer">
+          <p class="popup-title" id="popup-title">Clash 机场推荐</p>
+          <img class="popup-image" src="https://free.picui.cn/free/2026/06/05/6a229370bf0c1.png" alt="Clash 机场推荐广告" loading="lazy" referrerpolicy="no-referrer">
+        </a>
+        <div class="popup-shop-wrap"><a class="popup-shop-btn" href="https://189.24.66.76/register?aff=DjVQGjJK" target="_blank" rel="sponsored noopener noreferrer" aria-label="打开加速器下载页面">加速器下载</a></div>
+      </div>
+    </div>
+  </div>
+<script src="/assets/main.js" defer></script>
+</body>
+</html>
+
